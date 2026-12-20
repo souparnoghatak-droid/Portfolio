@@ -33,7 +33,7 @@ jobs:
       - name: Upload portfolio
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './Souparno_Ghatak_Portfolio_v2'
+          path: .
 
       - name: Deploy to GitHub Pages
         id: deployment
